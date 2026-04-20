@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do By Typescript</title>
+  </head>
+  <body>
+    <div class="adding-section">
+        <form onsubmit="handleTask(event)">
+            <label for="task">Task</label>
+            <input type="text" name="task" id="task" >
+            <label for="date">Due Date</label>
+            <input type="date" name="date" id="date">
+        
+            <button type="submit">Add</button>
+        </form>
+        <div class="list-section">
+            <ul id="taskList"></ul>
+        </div>
+        
+    </div>
+    <script src="/index.js" defer></script>
+  </body>
+</html>
